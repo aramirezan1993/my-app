@@ -1,0 +1,11 @@
+{
+  "name": "my-app",
+  "dependencies": {
+    "next": "13.4.12",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "framer-motion": "^10.16.4",
+    "lucide-react": "^0.268.0",
+    "stripe": "^12.0.0"
+  }
+}
